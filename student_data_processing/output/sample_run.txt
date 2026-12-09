@@ -1,0 +1,224 @@
+Loaded: /mnt/data/student_data_processing/data/students_dirty.csv | Shape: (20, 9)
+Columns: ['student_id', 'name', 'department', 'gender', 'maths', 'science', 'english', 'attendance_pct', 'city']
+student_id          int64
+name               object
+department         object
+gender             object
+maths             float64
+science           float64
+english           float64
+attendance_pct    float64
+city               object
+dtype: object
+   student_id         name department  ... english  attendance_pct     city
+0         101     Asha Rao        CSE  ...    79.0            95.0     Pune
+1         102   Ravi Kumar        ECE  ...     NaN            81.5    Delhi
+2         103   Meena Iyer        CSE  ...    58.0            60.0  Chennai
+3         101     Asha Rao        CSE  ...    79.0            95.0     Pune
+4         104  Sameer Khan       MECH  ...    70.0            74.0    Delhi
+
+[5 rows x 9 columns]
+Loaded: /mnt/data/student_data_processing/data/sales_dirty.csv | Shape: (21, 7)
+Columns: ['order_id', 'product', 'category', 'region', 'quantity', 'unit_price', 'order_date']
+order_id       int64
+product       object
+category      object
+region        object
+quantity       int64
+unit_price     int64
+order_date    object
+dtype: object
+   order_id  product     category region  quantity  unit_price  order_date
+0      5001   Laptop  Electronics  North         3       45000  2026-03-14
+1      5002    Mouse  Electronics  South        10         500  2026-03-15
+2      5003    Chair    Furniture   East         4        3500  2026-03-18
+3      5004  Stapler   Stationery   West        20          70  2026-04-02
+4      5005   Laptop  Electronics  North         2       45000  2026-04-06
+Loaded: /mnt/data/student_data_processing/data/departments.csv | Shape: (3, 3)
+Columns: ['department', 'hod', 'building']
+department    object
+hod           object
+building      object
+dtype: object
+  department        hod building
+0        CSE  Dr Sharma  Block A
+1        ECE   Dr Mehta  Block B
+2       MECH     Dr Rao  Block C
+
+--- DATA CLEANING ---
+Student missing values:
+ student_id        0
+name              0
+department        0
+gender            0
+maths             1
+science           1
+english           2
+attendance_pct    0
+city              0
+dtype: int64
+
+--- PYTHON COLLECTIONS ---
+Subjects: ('maths', 'science', 'english')
+Unique departments: {'ECE', 'MECH', 'CSE'}
+Unique cities: {'Jaipur', 'Mumbai', 'Pune', 'Delhi', 'Chennai', 'Kolkata', 'Ahmedabad'}
+Department counts: {'CSE': 8, 'ECE': 5, 'MECH': 5}
+CSE and attendance above 75: 5
+
+--- NUMPY STATISTICS ---
+shape (18, 3)
+subject_mean [71.66666667 71.77777778 73.11111111]
+subject_median [76. 73. 77.]
+subject_std [18.05854676 14.23436981 13.38692932]
+percentiles [[62.5  62.25 65.  ]
+ [76.   73.   77.  ]
+ [84.5  83.25 81.5 ]]
+Failing scores: [32.]
+
+--- PANDAS ANALYSIS ---
+Top 5:
+    student_id        name department gender  ...  grade  result        hod  building
+0         112   Anaya Sen       MECH      F  ...     A+    Pass     Dr Rao   Block C
+1         105   Kiran Das        CSE      F  ...      A    Pass  Dr Sharma   Block A
+2         114    Isha Roy        CSE      F  ...      A    Pass  Dr Sharma   Block A
+3         101    Asha Rao        CSE      F  ...      A    Pass  Dr Sharma   Block A
+4         108  Neha Singh        CSE      F  ...      A    Pass  Dr Sharma   Block A
+
+[5 rows x 16 columns]
+Department frequency:
+             count  percent
+department                
+CSE             8    44.44
+ECE             5    27.78
+MECH            5    27.78
+Department and gender:
+ gender      F  M
+department      
+CSE         6  2
+ECE         2  3
+MECH        2  3
+Grouped summary:
+             count    mean    min    max
+department                             
+CSE             8  211.62  125.0  263.0
+ECE             5  222.80  212.0  234.0
+MECH            5  218.20  175.0  280.0
+
+--- REPORTS ---
+STUDENT PERFORMANCE REPORT (2026-12-02)
+Total students analysed: 18
+Overall average: 72.19%
+Highest / Lowest: 93.33% / 41.67%
+Pass / Fail: 17 / 1
+
+DEPARTMENT SUMMARY
+            student_id  average
+department                     
+CSE                  8    70.54
+ECE                  5    74.27
+MECH                 5    72.73
+
+TOP 5 STUDENTS
+      name department  percentage grade
+ Anaya Sen       MECH   93.333333    A+
+ Kiran Das        CSE   87.666667     A
+  Isha Roy        CSE   87.333333     A
+  Asha Rao        CSE   86.333333     A
+Neha Singh        CSE   85.666667     A
+
+BOTTOM 5 STUDENTS
+        name department  percentage grade
+  Manav Jain        CSE   41.666667     E
+Vikram Joshi        CSE   43.666667     E
+  Meena Iyer        CSE   51.666667     D
+ Rohan Mehta       MECH   58.333333     D
+   Kabir Ali       MECH   60.666667     C
+
+GRADE DISTRIBUTION
+grade  count
+    F      0
+    E      2
+    D      2
+    C      1
+    B      6
+    A      6
+   A+      1
+
+ATTENDANCE CONCERNS (<75%)
+        name  attendance_pct    city
+  Meena Iyer            60.0 Chennai
+ Sameer Khan            74.0   Delhi
+ Rohan Mehta            72.0  Jaipur
+Vikram Joshi            68.0   Delhi
+  Manav Jain            70.0  Jaipur
+
+INSIGHTS
+ECE has the highest department average.
+5.56% of students failed at least one subject.
+
+BUSINESS SALES REPORT (2026-12-02)
+Total orders: 20
+Total revenue: 509,400.00
+Average order value: 25,470.00
+
+REVENUE BY REGION
+region
+North    292500.0
+East      97250.0
+West      62900.0
+South     56750.0
+
+REVENUE BY CATEGORY
+category
+Electronics    376200.0
+Furniture      126500.0
+Stationery       6700.0
+
+REGION / CATEGORY / PRODUCT SUMMARY
+                             total_revenue  average_quantity  order_count
+region category    product                                               
+East   Electronics Laptop          45000.0               1.0            1
+                   Monitor         36000.0               3.0            1
+       Furniture   Chair           14000.0               4.0            1
+       Stationery  Notebook         1500.0              30.0            1
+                   Pen               750.0              50.0            1
+North  Electronics Laptop         225000.0               2.5            2
+                   Monitor         48000.0               4.0            1
+       Furniture   Chair           17500.0               5.0            1
+       Stationery  Notebook         2000.0              40.0            1
+South  Electronics Keyboard         7200.0               6.0            1
+                   Mouse            5000.0              10.0            1
+       Furniture   Desk            25500.0               3.0            1
+                   Table           18000.0               2.0            1
+       Stationery  Stapler          1050.0              15.0            1
+West   Electronics Keyboard         6000.0               5.0            1
+                   Mouse            4000.0               8.0            1
+       Furniture   Desk            42500.0               5.0            1
+                   Table            9000.0               1.0            1
+       Stationery  Stapler          1400.0              20.0            1
+
+REVENUE PIVOT TABLE
+category  Electronics  Furniture  Stationery
+region                                      
+East          81000.0    14000.0      2250.0
+North        273000.0    17500.0      2000.0
+South         12200.0    43500.0      1050.0
+West          10000.0    51500.0      1400.0
+
+MONTHLY TREND
+month
+April 2026    118400.0
+June 2026     160250.0
+March 2026    154000.0
+May 2026       76750.0
+
+Best product: Laptop (270,000.00)
+Worst product: Pen (750.00)
+
+DATA QUALITY REPORT
+STUDENT DATA
+{'rows_before': 20, 'duplicates_removed': 2, 'id_conflicts': [], 'missing_before': {'student_id': 0, 'name': 0, 'department': 0, 'gender': 0, 'maths': 1, 'science': 1, 'english': 2, 'attendance_pct': 0, 'city': 0}, 'invalid_values': 1, 'numeric_filled': 4, 'text_filled': 0, 'rows_after': 18, 'strategy': 'median'}
+SALES DATA
+{'rows_before': 21, 'duplicates_removed': 1, 'id_conflicts': [], 'missing_before': {'order_id': 0, 'product': 0, 'category': 0, 'region': 0, 'quantity': 0, 'unit_price': 0, 'order_date': 0}, 'invalid_values': 1, 'numeric_filled': 1, 'text_filled': 0, 'rows_after': 20, 'strategy': 'median'}
+
+All reports saved in the output folder.

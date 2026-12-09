@@ -1,0 +1,50 @@
+STUDENT PERFORMANCE REPORT (2026-12-09)
+Total students analysed: 18
+Overall average: 72.19%
+Highest / Lowest: 93.33% / 41.67%
+Pass / Fail: 17 / 1
+
+DEPARTMENT SUMMARY
+            student_id  average
+department                     
+CSE                  8    70.54
+ECE                  5    74.27
+MECH                 5    72.73
+
+TOP 5 STUDENTS
+      name department  percentage grade
+ Anaya Sen       MECH   93.333333    A+
+ Kiran Das        CSE   87.666667     A
+  Isha Roy        CSE   87.333333     A
+  Asha Rao        CSE   86.333333     A
+Neha Singh        CSE   85.666667     A
+
+BOTTOM 5 STUDENTS
+        name department  percentage grade
+  Manav Jain        CSE   41.666667     E
+Vikram Joshi        CSE   43.666667     E
+  Meena Iyer        CSE   51.666667     D
+ Rohan Mehta       MECH   58.333333     D
+   Kabir Ali       MECH   60.666667     C
+
+GRADE DISTRIBUTION
+grade  count
+    F      0
+    E      2
+    D      2
+    C      1
+    B      6
+    A      6
+   A+      1
+
+ATTENDANCE CONCERNS (<75%)
+        name  attendance_pct    city
+  Meena Iyer            60.0 Chennai
+ Sameer Khan            74.0   Delhi
+ Rohan Mehta            72.0  Jaipur
+Vikram Joshi            68.0   Delhi
+  Manav Jain            70.0  Jaipur
+
+INSIGHTS
+ECE has the highest department average.
+5.56% of students failed at least one subject.

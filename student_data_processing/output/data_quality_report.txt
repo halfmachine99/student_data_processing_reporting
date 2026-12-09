@@ -1,0 +1,5 @@
+DATA QUALITY REPORT
+STUDENT DATA
+{'rows_before': 20, 'duplicates_removed': 2, 'id_conflicts': [], 'missing_before': {'student_id': 0, 'name': 0, 'department': 0, 'gender': 0, 'maths': 1, 'science': 1, 'english': 2, 'attendance_pct': 0, 'city': 0}, 'invalid_values': 1, 'numeric_filled': 4, 'text_filled': 0, 'rows_after': 18, 'strategy': 'median'}
+SALES DATA
+{'rows_before': 21, 'duplicates_removed': 1, 'id_conflicts': [], 'missing_before': {'order_id': 0, 'product': 0, 'category': 0, 'region': 0, 'quantity': 0, 'unit_price': 0, 'order_date': 0}, 'invalid_values': 1, 'numeric_filled': 1, 'text_filled': 0, 'rows_after': 20, 'strategy': 'median'}

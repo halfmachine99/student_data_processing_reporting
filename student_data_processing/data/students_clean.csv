@@ -1,0 +1,19 @@
+student_id,name,department,gender,maths,science,english,attendance_pct,city
+101,Asha Rao,CSE,F,92.0,88.0,79.0,95.0,Pune
+102,Ravi Kumar,ECE,M,67.0,72.0,77.0,81.5,Delhi
+103,Meena Iyer,CSE,F,45.0,52.0,58.0,60.0,Chennai
+104,Sameer Khan,MECH,M,76.0,66.0,70.0,74.0,Delhi
+105,Kiran Das,CSE,F,90.0,85.0,88.0,88.0,Jaipur
+106,Arjun Shah,ECE,M,78.0,81.0,75.0,91.0,Mumbai
+107,Kiran Das,CSE,F,82.0,80.0,79.0,88.0,Jaipur
+108,Neha Singh,CSE,F,85.0,90.0,82.0,79.0,Delhi
+109,Rohan Mehta,MECH,M,55.0,61.0,59.0,72.0,Jaipur
+110,Priya Nair,ECE,F,74.0,69.0,77.0,83.0,Pune
+111,Vikram Joshi,CSE,M,32.0,48.0,51.0,68.0,Delhi
+112,Anaya Sen,MECH,F,96.0,93.0,91.0,98.0,Mumbai
+113,Dev Patel,ECE,M,76.0,76.0,80.0,86.0,Ahmedabad
+114,Isha Roy,CSE,F,88.0,84.0,90.0,93.0,Kolkata
+115,Kabir Ali,MECH,M,61.0,57.0,64.0,77.0,Delhi
+116,Diya Bose,ECE,F,71.0,73.0,68.0,89.0,Kolkata
+117,Manav Jain,CSE,M,39.0,44.0,42.0,70.0,Jaipur
+118,Sara Khan,MECH,F,83.0,73.0,86.0,96.0,Pune

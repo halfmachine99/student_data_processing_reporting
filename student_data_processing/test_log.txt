@@ -1,0 +1,41 @@
+test_01_missing_report (test_main.ProjectTests.test_01_missing_report) ... ok
+test_02_remove_exact_duplicates (test_main.ProjectTests.test_02_remove_exact_duplicates) ... ok
+test_03_remove_duplicate_ids (test_main.ProjectTests.test_03_remove_duplicate_ids) ... ok
+test_04_fill_missing_numeric (test_main.ProjectTests.test_04_fill_missing_numeric) ... ok
+test_05_mean_strategy (test_main.ProjectTests.test_05_mean_strategy) ... ok
+test_06_zero_strategy (test_main.ProjectTests.test_06_zero_strategy) ... ok
+test_07_invalid_marks (test_main.ProjectTests.test_07_invalid_marks) ... ok
+test_08_invalid_quantity (test_main.ProjectTests.test_08_invalid_quantity) ... ok
+test_09_frequency (test_main.ProjectTests.test_09_frequency) ... ok
+test_10_unique_set (test_main.ProjectTests.test_10_unique_set) ... ok
+test_11_sort_records (test_main.ProjectTests.test_11_sort_records) ... ok
+test_12_numpy_shape (test_main.ProjectTests.test_12_numpy_shape) ... ok
+test_13_numpy_row_totals (test_main.ProjectTests.test_13_numpy_row_totals) ... ok
+test_14_numpy_fail_mask (test_main.ProjectTests.test_14_numpy_fail_mask) ... ok
+test_15_grade_columns (test_main.ProjectTests.test_15_grade_columns) ... ok
+test_16_grade_boundaries (test_main.ProjectTests.test_16_grade_boundaries) ... ok
+test_17_filter_range (test_main.ProjectTests.test_17_filter_range) ... ok
+test_17_filter_single (test_main.ProjectTests.test_17_filter_single) ... ok
+test_18_sort_dataframe (test_main.ProjectTests.test_18_sort_dataframe) ... ok
+test_19_group_summary (test_main.ProjectTests.test_19_group_summary) ... ok
+test_20_frequency_percent (test_main.ProjectTests.test_20_frequency_percent) ... ok
+test_21_grade_distribution (test_main.ProjectTests.test_21_grade_distribution) ... ok
+test_22_crosstab (test_main.ProjectTests.test_22_crosstab) ... ok
+test_23_merge (test_main.ProjectTests.test_23_merge) ... ok
+test_24_monthly_sales (test_main.ProjectTests.test_24_monthly_sales) ... ok
+test_25_load_missing_file (test_main.ProjectTests.test_25_load_missing_file) ... ok
+test_26_build_dataframe (test_main.ProjectTests.test_26_build_dataframe) ... ok
+test_27_empty_csv (test_main.ProjectTests.test_27_empty_csv) ... ok
+test_28_single_row_dataset (test_main.ProjectTests.test_28_single_row_dataset) ... ok
+test_29_all_identical_rows (test_main.ProjectTests.test_29_all_identical_rows) ... ok
+test_30_student_report (test_main.ProjectTests.test_30_student_report) ... ok
+test_31_sales_report (test_main.ProjectTests.test_31_sales_report) ... ok
+test_32_quality_report (test_main.ProjectTests.test_32_quality_report) ... ok
+test_33_empty_report (test_main.ProjectTests.test_33_empty_report) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.206s
+
+OK
+File not found: /mnt/data/student_data_processing/not_here.csv
+File is empty: /mnt/data/student_data_processing/data/empty_students.csv
